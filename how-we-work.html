@@ -327,6 +327,11 @@ header{transition:background .25s,color .25s,transform .25s}
 @media (max-width:760px){header.away{transform:translateY(-100%)}}
 @media (prefers-reduced-motion:reduce){header{transition:none}}
 </style>
+<style>
+/* v4.3.8: section titles and the text under them share one width; quotes, exhibits, figures and boxes run to the page margin */
+main h1,main h2,main h3,main p,main ul,main blockquote,main .finder{max-width:none!important}
+main .lead,main .body,main .range,main .stat,main .order,main .hero p{max-width:760px!important}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>

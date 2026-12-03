@@ -349,6 +349,11 @@ header{transition:background .25s,color .25s,transform .25s}
 @media (max-width:760px){header.away{transform:translateY(-100%)}}
 @media (prefers-reduced-motion:reduce){header{transition:none}}
 </style>
+<style>
+/* v4.3.8: section titles and the text under them share one width; quotes, exhibits, figures and boxes run to the page margin */
+main h1,main h2,main h3,main p,main ul,main blockquote,main .finder{max-width:none!important}
+main .lead,main .body,main .range,main .stat,main .order,main .hero p{max-width:760px!important}
+</style>
 </head>
 
 <body>
@@ -368,7 +373,7 @@ header{transition:background .25s,color .25s,transform .25s}
 
 <!-- Expertise: draft 0.16, 25 November 2026. Not live. -->
 <div class="hero"><div class="wrap">
-  <h1 style="text-wrap:balance">We work on the plan, the raise, the market and the execution, <span style="color:var(--accent)">with the correct specialist where the work needs one.</span></h1>
+  <h1>We work on the plan, the raise, the market and the execution, <span style="color:var(--accent)">with the correct specialist where the work needs one.</span></h1>
   <p style="margin-top:26px">The plan is the company's, and so is the execution. We support the team at every step, and the specialists work to the same plan.</p>
   <div class="finder" id="finder" hidden>
     <label for="fq">Where is the company today?</label>

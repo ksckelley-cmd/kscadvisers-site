@@ -291,16 +291,10 @@
 @media (max-width:760px){.links{flex-wrap:wrap;max-width:100%;row-gap:2px}.links .sep{flex-basis:100%;width:auto;height:0;background:none}}
 </style>
 <style>
-/* v4.3.7 home: section openings use the width (heading left, text right) */
-@media (min-width:981px){
-  .intro{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px;align-items:start}
-  .intro .lead{margin:0}
-  .intro .body{max-width:none;padding-top:6px}
-  .intro .body p:last-child{margin-bottom:0}
-}
-@media (max-width:980px){.intro .lead{margin:0 0 24px}}
+/* section text under its title */
+.intro .lead{margin:0 0 24px}
 .intro.after{margin-top:36px}
-@media (max-width:980px){.intro.after > div:first-child{display:none}}
+.intro.after > div:first-child{display:none}
 /* headings coded as headings, looking as before */
 h2.eyebrow{font-family:var(--sans);font-weight:600;letter-spacing:.18em;line-height:inherit}
 .xb h3{font-family:var(--serif);font-size:21px;line-height:1.25;color:var(--dark);margin:0 0 10px;font-weight:400;letter-spacing:normal}
@@ -325,6 +319,13 @@ main:focus{outline:none}
 header{transition:background .25s,color .25s,transform .25s}
 @media (max-width:760px){header.away{transform:translateY(-100%)}}
 @media (prefers-reduced-motion:reduce){header{transition:none}}
+</style>
+<style>
+/* v4.3.8: section titles and the text under them share one width; quotes, exhibits, figures and boxes run to the page margin */
+main h1,main h2,main h3,main p,main ul,main blockquote,main .finder{max-width:none!important}
+main .lead,main .body,main .range,main .stat,main .order,main .hero p{max-width:760px!important}
+main .profile p{max-width:760px!important}
+#why .figs{max-width:760px}
 </style>
 </head>
 <body>
