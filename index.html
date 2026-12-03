@@ -300,6 +300,24 @@ h2.eyebrow{font-family:var(--sans);font-weight:600;letter-spacing:.18em;line-hei
 .xb h3{font-family:var(--serif);font-size:21px;line-height:1.25;color:var(--dark);margin:0 0 10px;font-weight:400;letter-spacing:normal}
 .trig h3.say{font-weight:normal;letter-spacing:normal}
 /* lanes exhibit: each label centred under its column */
+.apart .tracks{padding-bottom:0}
+.apart .marks .m{display:block;position:relative;height:16px}
+.apart .marks em{position:absolute;left:16.67%;transform:translateX(-50%)}
+.apart .marks em.g1{left:50%}
+.apart .marks em.g2{left:83.33%}
+.guides{position:absolute;left:120px;right:0;top:6px;height:138px;z-index:1;pointer-events:none}
+.trk .ln .tag{position:absolute;top:12px;transform:translateX(-50%);font-style:normal;font-size:10px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--accent);white-space:nowrap;background:var(--white);padding:0 3px;z-index:2}
+.calls{display:grid;grid-template-columns:104px minmax(0,1fr);gap:16px;margin-top:6px}
+.calls .c{position:relative;display:block;height:34px}
+.calls em{position:absolute;top:0;transform:translateX(-50%);width:150px;text-align:center;font-style:normal;font-size:11px;line-height:1.35;font-weight:600;color:var(--dark)}
+.calls em.warn{color:var(--gold-c)}
+@media (max-width:760px){.calls em{width:120px;font-size:10px}}
+.joined .trk .ln .tag{top:14px}
+.apart .trk .ln i.hl{background:var(--accent)}
+.apart .trk .ln i:not(.hl){background:var(--white);border:2px solid var(--accent);box-sizing:border-box}
+.ex-key{margin:22px 0 0;font-size:13px;line-height:1.5;color:var(--muted)}
+.ex-key b{font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--dark);margin-right:10px}
+.guides b{position:absolute;top:0;bottom:0;margin-left:-1px;border-left:2px dotted var(--accent);opacity:.6}
 .joined .marks .m{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
 .joined .marks em,.joined .marks em:last-child{text-align:center;white-space:normal}
 /* lighter dots one step darker */
@@ -380,35 +398,38 @@ main .profile p{max-width:760px!important}
   </div>
 
   <figure class="exhibit pair lanes-ex" aria-labelledby="ex1-title">
-    <div class="ex-label">A medtech example</div>
+    <div class="ex-label">An early-stage medtech example</div>
     <h3 class="ex-title" id="ex1-title">In medtech, three lanes have to move together: regulatory, finance and commercial.</h3>
     <div class="lanes">
       <div class="panel apart">
-        <div class="col-head">Three plans, an unclear milestone</div>
+        <div class="col-head">Three lanes, a technical milestone</div>
         <div class="tracks" role="img" aria-label="Regulatory, finance and commercial each show their own progress points, and none of them line up.">
-          <div class="trk"><span class="nm">Regulatory</span><span class="ln"><i style="left:12%"></i><i style="left:47%"></i><i style="left:71%"></i></span></div>
-          <div class="trk"><span class="nm">Finance</span><span class="ln"><i style="left:26%"></i><i style="left:60%"></i></span></div>
-          <div class="trk"><span class="nm">Commercial</span><span class="ln"><i style="left:37%"></i><i style="left:90%"></i></span></div>
+          <div class="guides"><b style="left:16.67%"></b><b style="left:50%"></b><b style="left:83.33%"></b></div>
+          <div class="trk"><span class="nm">Regulatory</span><span class="ln"><i class="hl" style="left:16.67%"></i><i class="hl" style="left:50%"></i><i style="left:71%"></i></span></div>
+          <div class="trk"><span class="nm">Finance</span><span class="ln"><i class="hl" style="left:26%"></i><i style="left:60%"></i><em class="tag" style="left:26%">Grant</em></span></div>
+          <div class="trk"><span class="nm">Commercial</span><span class="ln"><i style="left:60%"></i><i style="left:90%"></i></span></div>
+          <div class="marks"><span></span><span class="m"><em>Start</em><em class="g1">M1</em><em class="g2">M2</em></span></div>
+          <div class="calls"><span></span><span class="c"><em class="warn" style="left:50%">TRL milestone reached. Grant spent.</em></span></div>
         </div>
       </div>
       <div class="panel joined">
-        <div class="col-head">One plan, one milestone</div>
+        <div class="col-head">One plan, three lanes, a market-based milestone</div>
         <div class="tracks" role="img" aria-label="Regulatory, finance and commercial meet at the same three points: now, the next milestone, and the one after.">
-          <div class="joins"><b style="left:16.67%"></b><b style="left:50%"></b><b style="left:83.33%"></b></div>
           <div class="trk"><span class="nm">Regulatory</span><span class="ln"><i style="left:16.67%"></i><i style="left:50%"></i><i style="left:83.33%"></i></span></div>
-          <div class="trk"><span class="nm">Finance</span><span class="ln"><i style="left:16.67%"></i><i style="left:50%"></i><i style="left:83.33%"></i></span></div>
+          <div class="trk"><span class="nm">Finance</span><span class="ln"><i style="left:16.67%"></i><i style="left:50%"></i><i style="left:83.33%"></i><em class="tag" style="left:50%">Risk capital</em></span></div>
           <div class="trk"><span class="nm">Commercial</span><span class="ln"><i style="left:16.67%"></i><i style="left:50%"></i><i style="left:83.33%"></i></span></div>
-          <div class="marks"><span></span><span class="m"><em>Now</em><em>Next milestone</em><em>The one after</em></span></div>
+          <div class="marks"><span></span><span class="m"><em>Start</em><em>M1</em><em>M2</em></span></div>
+          <div class="calls"><span></span><span class="c"><em style="left:50%">Funding sized to the correct milestone</em></span></div>
         </div>
       </div>
     </div>
+    <p class="ex-key"><b>Start</b> All three lanes begin with early evidence.</p>
   </figure>
 
   <div class="trig">
-    <p class="say stmt">Value is lost in the gaps between the lanes.</p>
+    <p class="say stmt">Investors will not fund a plan they do not understand.</p>
     <div class="lede">
-      <p>Investors, boards and buyers look for one plan that holds together across the lanes and across the milestones.</p>
-      <p><strong>That is progress that is easy to explain and easy to recognise.</strong></p>
+      <p><strong>They fund progress that is easy to explain and easy to recognise.</strong> Value is lost in the gaps between the lanes. Investors, boards and buyers look for one plan that holds together across the lanes and across the milestones.</p>
       <p>A venture investor is looking for a reason to say no, and often finds it in the first few minutes. Every stakeholder, from the board to a buyer, needs to hear the same story in their own terms. When the lanes tell different stories, the gaps show when the stakes are highest.</p>
     </div>
   </div>
