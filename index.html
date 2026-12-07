@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KSC Advisers</title>
-<meta name="description" content="One plan. Prepared for every milestone.">
+<meta name="description" content="Your plan from startup to exit. We help you build a fundable plan. And execute.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="KSC Advisers">
 <meta property="og:title" content="KSC Advisers">
-<meta property="og:description" content="One plan. Prepared for every milestone.">
+<meta property="og:description" content="Your plan from startup to exit. We help you build a fundable plan. And execute.">
 <meta property="og:url" content="https://kscadvisors.com/">
 <meta property="og:image" content="https://kscadvisors.com/assets/share-card.jpg?v=2">
 <meta property="og:image:width" content="1200">
@@ -349,6 +349,87 @@ main .profile p{max-width:760px!important}
 #model .after-q{margin:22px 0 0}
 #model .trig + .cq{margin-top:56px}
 #model .trk .ln .tag{background:transparent}
+.tracks.sw{position:relative}
+.sw .trk{height:54px}
+.sw .trk .ln{height:28px;background:none}
+.sw .trk .ln u{position:absolute;top:0;height:28px;margin-left:9px;width:calc(33.33% - 26px);background:rgba(7,86,122,.14);border:1px solid var(--accent);box-sizing:border-box;text-decoration:none;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 6px;font-size:12px;line-height:1.15;font-weight:600;color:var(--dark)}
+.sw .trk .ln u.s1{left:16.67%}
+.sw .trk .ln u.s2{left:50%}
+.sw .trk .ln u::after{content:"";position:absolute;left:100%;top:50%;margin-left:2px;transform:translateY(-50%);border-left:7px solid var(--accent);border-top:4px solid transparent;border-bottom:4px solid transparent}
+.sw .gates{position:absolute;left:120px;right:0;top:0;height:162px;pointer-events:none}
+.sw .gates b{position:absolute;top:4px;bottom:4px;margin-left:-1px;border-left:2px solid #8FB3C6}
+.sw .gates b.g0{left:16.67%}
+.sw .gates b.g1{left:50%}
+.sw .gates b.g2{left:83.33%}
+.sw .gates b.hl{margin-left:-1.5px;border-left:3px solid var(--accent)}
+@media (max-width:760px){
+.sw .trk{height:60px}
+.sw .trk .ln,.sw .trk .ln u{height:38px}
+.sw .trk .ln u{width:calc(50% - 22px);margin-left:7px;font-size:10.5px;padding:0 3px}
+.sw .trk .ln u.s1{left:0}
+.sw .gates{height:180px}
+.sw .gates b.g0{left:0}
+.sw .gates b.g2{left:100%}
+.joined .sw .marks .m{display:flex;justify-content:space-between}
+.joined .sw .marks em:first-child{text-align:left}
+.joined .sw .marks em:last-child{text-align:right}
+}
+.sw .calls em{width:230px}
+@media (max-width:760px){.sw .calls em{width:170px}.sw .calls .c{height:44px}}
+.apart .trk .ln{background:linear-gradient(to right,transparent 16.67%,#B9D0DC 16.67%)}
+.apart .guides b:first-child{border-left:2px solid #8FB3C6;opacity:1}
+.apart .trk .ln{background:#B9D0DC}
+.apart .marks em{left:0}
+.apart .marks em.g1{left:33.33%}
+.apart .marks em.g2{left:66.67%}
+@media (min-width:761px){
+.sw .trk .ln u.s1{left:0}
+.sw .trk .ln u.s2{left:33.33%}
+.sw .gates b.g0{left:0}
+.sw .gates b.g1{left:33.33%}
+.sw .gates b.g2{left:66.67%}
+.joined .sw .marks .m{display:block;position:relative;height:16px}
+.joined .sw .marks em{position:absolute;left:0;transform:translateX(-50%)}
+.joined .sw .marks em:nth-child(2){left:33.33%}
+.joined .sw .marks em:nth-child(3){left:66.67%}
+}
+@media (min-width:761px){
+.sw .trk .ln u.s3{left:66.67%}
+.sw .gates b.g3{left:100%}
+.joined .sw .marks em:nth-child(4){left:auto;right:0;transform:none}
+}
+@media (max-width:760px){
+.sw .trk{display:block;height:auto;margin-bottom:12px}
+.sw .trk .nm{display:block;margin-bottom:5px}
+.sw .trk .ln u{width:calc(33.33% - 18px);margin-left:6px;font-size:10px;padding:0 2px}
+.sw .trk .ln u.s1{left:0}
+.sw .trk .ln u.s2{left:33.33%}
+.sw .trk .ln u.s3{left:66.67%}
+.sw .trk .ln u::after{border-left-width:5px;margin-left:1px}
+.sw .gates{left:0;top:0;height:auto;bottom:22px}
+.sw .gates b.g0{left:0}
+.sw .gates b.g1{left:33.33%}
+.sw .gates b.g2{left:66.67%}
+.sw .gates b.g3{left:100%}
+.sw .marks{display:block}
+.sw .marks>span:first-child{display:none}
+.joined .sw .marks .m{display:block;position:relative;height:16px}
+.joined .sw .marks em{position:absolute;left:0;transform:translateX(-50%)}
+.joined .sw .marks em:first-child{transform:none;text-align:left}
+.joined .sw .marks em:nth-child(2){left:33.33%}
+.joined .sw .marks em:nth-child(3){left:66.67%}
+.joined .sw .marks em:nth-child(4){left:auto;right:0;transform:none}
+}
+.apart .marks em.g3{left:auto;right:0;transform:none}
+#do{padding-top:0}
+#do .after-q{margin:26px 0 0}
+.xgrid.four{grid-template-columns:repeat(4,minmax(0,1fr));gap:0 36px;margin-top:32px}
+.xb ul.wd{list-style:none;margin:0;padding:0}
+.xb ul.wd li{font-size:14px;line-height:1.4;font-weight:600;color:var(--accent);padding:7px 0;border-top:1px solid var(--line)}
+@media (max-width:1100px){.xgrid.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){.xgrid.four{grid-template-columns:1fr}}
+.lanes-ex.nosub .ex-title{margin-bottom:18px}
+.lanes-ex.nosub .lanes{border-top:1px solid var(--dark);padding-top:14px}
 </style>
 </head>
 <body>
@@ -356,7 +437,7 @@ main .profile p{max-width:760px!important}
 <header><div class="wrap nav">
   <a class="brand" href="index.html" id="top"><b>KSC</b> Advisers</a>
   <nav class="links" aria-label="Site">
-    <div class="dd"><a class="top" href="index.html" aria-current="page">Home</a><button class="arr" type="button" aria-expanded="false" aria-controls="dd0" aria-label="Home menu"></button><div class="sub" id="dd0"><a href="index.html#why">Who we are</a><a href="index.html#work">What we do</a><a href="index.html#model">The milestone model</a><a href="index.html#raise">The raise</a><a href="index.html#markets">Across markets</a><a href="index.html#about">About us</a></div></div>
+    <div class="dd"><a class="top" href="index.html" aria-current="page">Home</a><button class="arr" type="button" aria-expanded="false" aria-controls="dd0" aria-label="Home menu"></button><div class="sub" id="dd0"><a href="index.html#do">What we do</a><a href="index.html#why">Who we are</a><a href="index.html#work">The challenge</a><a href="index.html#model">The milestone model</a><a href="index.html#raise">The raise</a><a href="index.html#markets">Across markets</a><a href="index.html#about">About us</a></div></div>
     <div class="dd"><a class="top" href="how-we-work.html">Approach</a><button class="arr" type="button" aria-expanded="false" aria-controls="dd1" aria-label="Approach menu"></button><div class="sub" id="dd1"><a href="how-we-work.html">How we work</a><a href="how-we-work.html#risk">How milestones remove risk</a><a href="how-we-work.html#process">Pre-commercialisation milestones</a><a href="how-we-work.html#market">Commercial milestones</a></div></div>
     <div class="dd end"><a class="top" href="expertise.html">Expertise</a><button class="arr" type="button" aria-expanded="false" aria-controls="dd2" aria-label="Expertise menu"></button><div class="sub" id="dd2"><a href="expertise.html#top">Overview</a><a href="expertise.html#plan">The plan</a><a href="expertise.html#raise">The raise</a><a href="expertise.html#market">The market</a><a href="expertise.html#growth">The execution</a><a href="expertise.html#specialists">The correct specialist</a><a href="expertise.html#expertise">Experience</a></div></div>
     <span class="sep" aria-hidden="true"></span>
@@ -367,8 +448,25 @@ main .profile p{max-width:760px!important}
 <main id="main" tabindex="-1">
 
 <div class="hero"><div class="wrap">
-  <h1>Your plan. Prepared for every milestone.<br><span style="color:var(--accent)">From startup to exit.</span></h1>
+  <h1>Your plan <span style="color:var(--accent)">from startup to exit.</span></h1>
 </div></div>
+
+<section id="do"><div class="wrap">
+  <div class="eyebrow">What we do</div>
+  <div class="intro">
+  <h2 class="lead">We help you build a fundable plan. <span class="turn">And execute.</span></h2>
+  <div class="body">
+    <p>Our clients include companies entering a new market or pivoting their go-to-market strategy. The plan is the company's, and so is the execution. We support the team at every step.</p>
+  </div>
+  </div>
+  <div class="xgrid four">
+    <div class="xb"><h3>The plan</h3><p>One plan the company can run and investors can follow, set to the milestones investors fund.</p><ul class="wd"><li>The commercial destination</li><li>The first market</li><li>Fundable milestones</li></ul></div>
+    <div class="xb"><h3>The raise</h3><p>Whatever an investor would find, you find first. You are prepared and confident.</p><ul class="wd"><li>The investor's read</li><li>Investor-grade financial materials</li><li>Ready for diligence</li></ul></div>
+    <div class="xb"><h3>The market</h3><p>After clearance, the hospital decides. We have built those markets in the UK, the EU and the US.</p><ul class="wd"><li>The first customers</li><li>The channel and the team</li><li>Across borders</li></ul></div>
+    <div class="xb"><h3>The execution</h3><p>After the raise, we sit beside the chief executive at the decisions where value is created or lost.</p><ul class="wd"><li>Scale</li><li>Transactions and exit</li><li>The board and the chief executive</li></ul></div>
+  </div>
+  <p class="after-q"><a class="more" href="expertise.html">See the 12 areas of work</a></p>
+</div></section>
 
 <section id="why" class="tan"><div class="wrap">
   <div class="eyebrow">Who we are</div>
@@ -388,7 +486,6 @@ main .profile p{max-width:760px!important}
     <p>We work alongside founders and their teams, bringing operating experience, guidance and the connections each milestone needs. The result is a company built to last, and one that makes a difference to the patients and providers it serves.</p>
   </div></div>
 
-  <p class="range">Our clients include companies entering a new market or pivoting their go-to-market strategy.</p>
 
 </div></section>
 
@@ -397,24 +494,23 @@ main .profile p{max-width:760px!important}
   <div class="intro">
   <h2 class="lead">Every company runs in more than one lane. <span class="turn">Each can be sound and still not add up.</span></h2>
   <div class="body">
-    <p>In medtech it is regulatory, finance and commercial. In a growing company it is the operating plan and the model. In a transaction it is the forecast and what diligence finds.</p>
+    <p>In medtech it is clinical, finance and commercial. In a growing company it is the validated science, the operating plan and the revenue model. In a transaction it is the forecast and what diligence finds.</p>
     <p>Each lane can be sound on its own and still not add up. Good advice arrives one lane at a time. Value is lost in the gaps between the lanes. A plan built that way is hard to present with confidence.</p>
   </div>
   </div>
 
-  <figure class="exhibit pair lanes-ex solo" aria-labelledby="ex1-title">
+  <figure class="exhibit pair lanes-ex solo nosub" aria-labelledby="ex1-title">
     <div class="ex-label">An early-stage medtech example</div>
-    <h3 class="ex-title" id="ex1-title">Plans often begin considering only early evidence and a technical milestone.</h3>
+    <h3 class="ex-title" id="ex1-title">Technical plans leave three lanes with unfunded, mismatched milestones.</h3>
     <div class="lanes">
       <div class="panel apart">
-        <div class="col-head">Three lanes with mismatched milestones</div>
-        <div class="tracks" role="img" aria-label="Regulatory, finance and commercial each show their own progress points, and none of them line up.">
-          <div class="guides"><b style="left:16.67%"></b><b style="left:50%"></b><b style="left:83.33%"></b></div>
-          <div class="trk"><span class="nm">Regulatory</span><span class="ln"><i class="hl" style="left:16.67%"></i><i class="hl" style="left:50%"></i><i style="left:71%"></i></span></div>
-          <div class="trk"><span class="nm">Finance</span><span class="ln"><i class="hl" style="left:26%"></i><i style="left:60%"></i><em class="tag" style="left:26%">Grant</em></span></div>
-          <div class="trk"><span class="nm">Commercial</span><span class="ln"><i style="left:60%"></i><i style="left:90%"></i></span></div>
-          <div class="marks"><span></span><span class="m"><em>Start</em><em class="g1">M1</em><em class="g2">M2</em></span></div>
-          <div class="calls"><span></span><span class="c"><em class="warn" style="left:50%">TRL milestone reached. Grant spent.</em></span></div>
+        <div class="tracks" role="img" aria-label="Clinical, finance and commercial each show their own progress points, and none of them line up.">
+          <div class="guides"><b style="left:0%"></b><b style="left:33.33%"></b><b style="left:66.67%"></b><b style="left:100%"></b></div>
+          <div class="trk"><span class="nm">Clinical</span><span class="ln"><i class="hl" style="left:0%"></i><i class="hl" style="left:33.33%"></i><i style="left:54.33%"></i></span></div>
+          <div class="trk"><span class="nm">Finance</span><span class="ln"><i class="hl" style="left:9.33%"></i><i style="left:43.33%"></i><em class="tag" style="left:9.33%">Grant</em></span></div>
+          <div class="trk"><span class="nm">Commercial</span><span class="ln"><i style="left:43.33%"></i><i style="left:73.33%"></i></span></div>
+          <div class="marks"><span></span><span class="m"><em>Start</em><em class="g1">M1</em><em class="g2">M2</em><em class="g3">M3</em></span></div>
+          <div class="calls"><span></span><span class="c"><em class="warn" style="left:33.33%">TRL milestone reached. Grant spent.</em></span></div>
         </div>
       </div>
     </div>
@@ -439,18 +535,17 @@ main .profile p{max-width:760px!important}
   </div>
   </div>
   <!-- client quote approved 23 Nov 2026 -->
-  <figure class="exhibit pair lanes-ex solo" aria-labelledby="ex2-title">
+  <figure class="exhibit pair lanes-ex solo nosub" aria-labelledby="ex2-title">
     <div class="ex-label">An early-stage medtech example</div>
-    <h3 class="ex-title" id="ex2-title">All three lanes begin with early evidence.</h3>
+    <h3 class="ex-title" id="ex2-title">A fundable milestone reduces commercial and clinical risk.</h3>
     <div class="lanes">
       <div class="panel joined">
-        <div class="col-head">A fundable milestone is the measure</div>
-        <div class="tracks" role="img" aria-label="Regulatory, finance and commercial meet at the same three points: now, the next milestone, and the one after.">
-          <div class="trk"><span class="nm">Regulatory</span><span class="ln"><i style="left:16.67%"></i><i style="left:50%"></i><i style="left:83.33%"></i></span></div>
-          <div class="trk"><span class="nm">Finance</span><span class="ln"><i style="left:16.67%"></i><i style="left:50%"></i><i style="left:83.33%"></i><em class="tag" style="left:50%">Risk capital</em></span></div>
-          <div class="trk"><span class="nm">Commercial</span><span class="ln"><i style="left:16.67%"></i><i style="left:50%"></i><i style="left:83.33%"></i></span></div>
-          <div class="marks"><span></span><span class="m"><em>Start</em><em>M1</em><em>M2</em></span></div>
-          <div class="calls"><span></span><span class="c"><em style="left:50%">Funding sized to the correct milestone</em></span></div>
+        <div class="tracks sw" role="img" aria-label="Swim lane chart. From Start to M1: clinical, evidence; finance, angels and grants; commercial, initial research. From M1 to M2: clinical, the regulatory pathway; finance, risk capital; commercial, targeted markets. From M2 to M3: clinical, market approval; finance, growth capital; commercial, market launch. All three lanes end on the same milestone line each time.">
+          <div class="gates"><b class="g0"></b><b class="g1 hl"></b><b class="g2"></b><b class="g3"></b></div>
+          <div class="trk"><span class="nm">Clinical</span><span class="ln"><u class="s1">Evidence</u><u class="s2">Regulatory pathway</u><u class="s3">Market approval</u></span></div>
+          <div class="trk"><span class="nm">Finance</span><span class="ln"><u class="s1">Angels and grants</u><u class="s2">Risk capital</u><u class="s3">Growth capital</u></span></div>
+          <div class="trk"><span class="nm">Commercial</span><span class="ln"><u class="s1">Initial research</u><u class="s2">Targeted markets</u><u class="s3">Market launch</u></span></div>
+          <div class="marks"><span></span><span class="m"><em>Start</em><em>M1</em><em>M2</em><em>M3</em></span></div>
         </div>
       </div>
     </div>
