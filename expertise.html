@@ -475,9 +475,9 @@ main .lead,main .body,main .range,main .stat,main .order,main .hero p{max-width:
     <div class="xb"><h4>Restructuring and turnaround</h4><p>Finance, operations and reporting rebuilt when the plan has stopped working.</p><p class="proof">Restructure of a division of a $3B healthcare system; a clean tech product pivot that drew an offer from a Fortune 100 competitor.</p></div>
   </div>
   <div class="figs">
-    <div><b>20+</b><span>Years as an operator and adviser</span></div>
-    <div><b>25+</b><span>Rounds funded, across five companies</span></div>
-    <div><b>3</b><span>Exits as founder or CEO</span></div>
+    <div><b>20+</b><span>Years as an operator</span></div>
+    <div><b>25+</b><span>Rounds funded</span></div>
+    <div><b>3</b><span>Exits as CEO</span></div>
   </div>
   <p style="margin:28px 0 0"><a class="more" href="index.html#about">About Kevin and Jonathan</a></p>
 </div></section>
@@ -652,5 +652,15 @@ main .lead,main .body,main .range,main .stat,main .order,main .hero p{max-width:
   mq.addEventListener("change",function(){set(false);});
 })();
 </script>
+<style>
+/* phone: the three figures stay side by side and shrink */
+@media (max-width:760px){
+  .figs{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .figs > div{padding:16px 0 0 14px;border-left:1px solid var(--line-2);border-bottom:0}
+  .figs > div:first-child{padding-left:0;border-left:0}
+  .figs b{font-size:30px;margin-bottom:8px}
+  .figs span{font-size:13px;line-height:1.4}
+}
+</style>
 </body>
 </html>
