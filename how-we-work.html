@@ -337,7 +337,8 @@ main .lead,main .body,main .range,main .stat,main .order,main .hero p{max-width:
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap nav">
   <a class="brand" href="index.html" id="top"><b>KSC</b> Advisers</a>
-  <nav class="links" aria-label="Site">
+  <button class="mtog" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+  <nav class="links" id="site-nav" aria-label="Site">
     <div class="dd"><a class="top" href="index.html">Home</a><button class="arr" type="button" aria-expanded="false" aria-controls="dd0" aria-label="Home menu"></button><div class="sub" id="dd0"><a href="index.html#do">What we do</a><a href="index.html#why">Who we are</a><a href="index.html#work">The challenge</a><a href="index.html#model">The milestone model</a><a href="index.html#raise">The raise</a><a href="index.html#markets">Across markets</a><a href="index.html#about">About us</a></div></div>
     <div class="dd"><a class="top" href="how-we-work.html" aria-current="page">Approach</a><button class="arr" type="button" aria-expanded="false" aria-controls="dd1" aria-label="Approach menu"></button><div class="sub" id="dd1"><a href="how-we-work.html">How we work</a><a href="how-we-work.html#risk">How milestones remove risk</a><a href="how-we-work.html#process">Pre-commercialisation milestones</a><a href="how-we-work.html#market">Commercial milestones</a></div></div>
     <div class="dd end"><a class="top" href="expertise.html">Expertise</a><button class="arr" type="button" aria-expanded="false" aria-controls="dd2" aria-label="Expertise menu"></button><div class="sub" id="dd2"><a href="expertise.html#top">Overview</a><a href="expertise.html#plan">The plan</a><a href="expertise.html#raise">The raise</a><a href="expertise.html#market">The market</a><a href="expertise.html#growth">The execution</a><a href="expertise.html#specialists">The correct specialist</a><a href="expertise.html#expertise">Experience</a></div></div>
@@ -589,12 +590,55 @@ main .lead,main .body,main .range,main .stat,main .order,main .hero p{max-width:
   window.addEventListener("scroll",function(){
     var y=window.scrollY;
     if(!mq.matches){show();last=y;return;}
-    if(y>last&&y>h.offsetHeight&&!h.contains(document.activeElement)){h.classList.add("away");}
+    if(y>last&&y>h.offsetHeight&&!h.contains(document.activeElement)&&!h.classList.contains("menu-open")){h.classList.add("away");}
     else if(y<last){show();}
     last=y;
   },{passive:true});
   h.addEventListener("focusin",show);
   mq.addEventListener("change",show);
+})();
+</script>
+<style>
+/* phone menu: one bar with the name and a menu button; the menu opens in a panel */
+.mtog{display:none}
+@media (max-width:760px){
+  header .nav{flex-wrap:nowrap;height:60px;padding-block:0;gap:0;position:static}
+  header{position:sticky}
+  .brand{flex:1 1 auto;font-size:20px;margin:0}
+  .mtog{display:inline-flex;flex-direction:column;justify-content:center;align-items:center;width:44px;height:44px;margin-right:-11px;padding:0;background:none;border:0;color:inherit;cursor:pointer}
+  .mtog span{display:block;width:22px;height:2px;background:currentColor;margin:2.5px 0;transition:transform .2s,opacity .2s}
+  header.menu-open .mtog span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+  header.menu-open .mtog span:nth-child(2){opacity:0}
+  header.menu-open .mtog span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+  .links{display:none;position:absolute;left:0;right:0;top:100%;background:var(--dark);max-height:calc(100vh - 60px);overflow-y:auto;padding:4px 20px 22px;border-top:1px solid rgba(255,255,255,.14);box-shadow:0 10px 24px rgba(0,0,0,.18);font-size:16px;gap:0;flex-wrap:nowrap;max-width:none}
+  header.menu-open .links{display:grid;grid-template-columns:auto auto 1fr;column-gap:26px;align-items:center}
+  .links > *{grid-column:1/-1}
+  .links .sep{display:none}
+  .links a{border-bottom:0!important;opacity:1}
+  .links .dd{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:0;border-bottom:1px solid rgba(255,255,255,.14)}
+  .links .dd > a.top{padding:15px 0;font-size:17px}
+  .links .dd > a.top[aria-current="page"]{color:#fff;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+  .links .dd > button.arr{min-width:44px;min-height:44px;margin:0 -12px 0 0;padding:0;justify-content:center}
+  .links .dd > button.arr::after{border-left-width:5px;border-right-width:5px;border-top-width:6px}
+  .links .dd .sub,.links .dd:hover .sub{display:none;position:static;flex:1 0 100%;min-width:0;background:none;border:0;box-shadow:none;padding:0 0 12px;margin:0}
+  .links .dd.open .sub{display:block}
+  .links .dd .sub::before{display:none}
+  .links .dd .sub a{color:#fff;opacity:.85;font-size:15px;font-weight:500;padding:9px 0 9px 14px}
+  .links .dd .sub a:hover,.links .dd .sub a:focus-visible{background:none;color:#fff;opacity:1}
+  .links > a[href^="https://access."]{display:block;padding:15px 0;font-size:17px;border-bottom:1px solid rgba(255,255,255,.14)!important}
+  .links a.ico{grid-column:auto;margin:18px 0 0;padding:4px 0}
+}
+</style>
+<script>
+/* phone menu: open and close the panel */
+(function(){
+  var h=document.querySelector("header"),t=h.querySelector(".mtog"),n=document.getElementById("site-nav"),mq=window.matchMedia("(max-width:760px)");
+  function set(o){h.classList.toggle("menu-open",o);t.setAttribute("aria-expanded",o?"true":"false");t.setAttribute("aria-label",o?"Close menu":"Open menu");}
+  t.addEventListener("click",function(e){e.stopPropagation();set(!h.classList.contains("menu-open"));});
+  n.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){set(false);});});
+  document.addEventListener("click",function(e){if(!h.contains(e.target)){set(false);}});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape"&&h.classList.contains("menu-open")&&!n.querySelector(".dd.open")){set(false);t.focus();}});
+  mq.addEventListener("change",function(){set(false);});
 })();
 </script>
 </body>
