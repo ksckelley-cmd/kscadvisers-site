@@ -315,7 +315,7 @@ main .lead,main .body,main .range,main .stat,main .order,main .hero p{max-width:
   <nav class="links" id="site-nav" aria-label="Site">
     <div class="dd"><a class="top" href="index.html">Home</a><button class="arr" type="button" aria-expanded="false" aria-controls="dd0" aria-label="Home menu"></button><div class="sub" id="dd0"><a href="index.html#do">What we do</a><a href="index.html#why">Who we are</a><a href="index.html#work">The challenge</a><a href="index.html#model">The milestone model</a><a href="index.html#raise">The raise</a><a href="index.html#markets">Across markets</a><a href="index.html#about">About us</a></div></div>
     <div class="dd"><a class="top" href="how-we-work.html">Approach</a><button class="arr" type="button" aria-expanded="false" aria-controls="dd1" aria-label="Approach menu"></button><div class="sub" id="dd1"><a href="how-we-work.html">How we work</a><a href="how-we-work.html#risk">How milestones remove risk</a><a href="how-we-work.html#process">Pre-commercialisation milestones</a><a href="how-we-work.html#market">Commercial milestones</a></div></div>
-    <div class="dd end"><a class="top" href="expertise.html">Expertise</a><button class="arr" type="button" aria-expanded="false" aria-controls="dd2" aria-label="Expertise menu"></button><div class="sub" id="dd2"><a href="expertise.html#top">Overview</a><a href="expertise.html#plan">The plan</a><a href="expertise.html#raise">The raise</a><a href="expertise.html#market">The market</a><a href="expertise.html#growth">The execution</a><a href="expertise.html#specialists">The correct specialist</a><a href="expertise.html#expertise">Experience</a></div></div>
+    <div class="dd end"><a class="top" href="expertise.html">Expertise</a><button class="arr" type="button" aria-expanded="false" aria-controls="dd2" aria-label="Expertise menu"></button><div class="sub" id="dd2"><a href="expertise.html#top">Overview</a><a href="expertise.html#plan">The plan</a><a href="expertise.html#raise">The raise</a><a href="expertise.html#market">The market</a><a href="expertise.html#growth">The execution</a><a href="expertise.html#expertise">Experience</a></div></div>
     <span class="sep" aria-hidden="true"></span>
     <a href="https://access.kscadvisers.co.uk/">Client Access</a>
     <a class="ico" href="mailto:kevin@kscadvisers.com" aria-label="Email Kevin" title="Email"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="1.5"/><path d="M3.6 7l8.4 6.2L20.4 7"/></svg></a><a class="ico ico-in" href="https://www.linkedin.com/in/kevinkelley4" aria-label="Kevin Kelley on LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="3" fill="currentColor"/><g class="g"><rect x="6" y="10" width="2.8" height="8"/><circle cx="7.4" cy="6.9" r="1.6"/><path d="M11 10h2.7v1.2c.5-.9 1.6-1.5 3-1.5 2.3 0 3.3 1.4 3.3 3.9V18h-2.8v-4c0-1.2-.4-2-1.5-2s-1.9.8-1.9 2.1V18H11z"/></g></svg></a>
@@ -372,7 +372,7 @@ main .lead,main .body,main .range,main .stat,main .order,main .hero p{max-width:
 
 </main>
 <footer><div class="wrap foot">
-  <span>KSC Advisers · Edinburgh, UK</span><span aria-hidden="true">·</span><a href="mailto:kevin@kscadvisers.com">kevin@kscadvisers.com</a><span aria-hidden="true">·</span><a href="privacy.html">Privacy</a><span aria-hidden="true">·</span><span>© 2026 KSC Advisers Ltd</span>
+  <span>KSC Advisers · Edinburgh, UK</span><span aria-hidden="true">·</span><a href="mailto:kevin@kscadvisers.com">kevin@kscadvisers.com</a><span class="brk" aria-hidden="true">·</span><a href="privacy.html">Privacy</a><span aria-hidden="true">·</span><span>© 2026 KSC Advisers Ltd</span>
 </div></footer>
 <script>
 (function(){
@@ -444,5 +444,16 @@ main .lead,main .body,main .range,main .stat,main .order,main .hero p{max-width:
   mq.addEventListener("change",function(){set(false);});
 })();
 </script>
+<style>
+/* phone: the footer wraps to two lines at a readable size */
+@media (max-width:760px){
+  footer{font-size:12px;padding:12px 0 13px;line-height:1.7}
+  .foot{flex-wrap:wrap;gap:0 7px;white-space:normal}
+  .foot .brk{flex-basis:100%;height:0;overflow:hidden}
+}
+@media (max-width:400px){footer{font-size:11px}.foot{gap:0 5px}}
+@media (max-width:370px){footer{font-size:10px}.foot{gap:0 4px}}
+@media (max-width:335px){footer{font-size:9.5px}.foot{gap:0 3px}}
+</style>
 </body>
 </html>
